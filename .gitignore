@@ -1,0 +1,7 @@
+.venv/
+mcp_venv/
+__pycache__/
+*.pyc
+.env
+.adk/
+*.db
